@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: 0.66b1
+  version: "0.67b0"
 
 package:
   name: opentelemetry-instrumentation-asyncio
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/opentelemetry-instrumentation-asyncio/opentelemetry_instrumentation_asyncio-${{ version }}.tar.gz
-  sha256: c2a593daee5eadd487fd08608b506da25f8e3805cbce1d5595097f8b427991d0
+  sha256: 0f8e498b5daafe6db901df1c98ec72d71340fe31fcab91b4f6e3f1b9f343bfc8
 
 build:
   number: 0
